@@ -1,0 +1,13 @@
+/target
+.env
+.env.*
+!.env.example
+*.log
+*.db
+*.sqlite
+.DS_Store
+._*
+__pycache__/
+deploy/config.json
+deploy/telegram.json
+state/

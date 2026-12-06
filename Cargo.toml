@@ -1,0 +1,28 @@
+[package]
+name = "bilberry-daily-report"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.93"
+
+[dependencies]
+anyhow = "=1.0.104"
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+httpdate = "1"
+reqwest = { version = "=0.13.4", default-features = false, features = ["blocking", "json", "query", "rustls"] }
+rust_decimal = { version = "=1.42.1", features = ["serde-str"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["arbitrary_precision"] }
+sha2 = "=0.10.9"
+
+[profile.dev]
+debug = 0
+incremental = false
+
+[profile.test]
+debug = 0
+incremental = false
+
+[profile.release]
+strip = true
+debug = 0
+incremental = false

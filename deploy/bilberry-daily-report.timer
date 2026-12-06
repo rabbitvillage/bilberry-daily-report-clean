@@ -1,0 +1,13 @@
+[Unit]
+Description=Bilberry daily 09:00 Japan report and missed-delivery retry
+
+[Timer]
+OnCalendar=*-*-* 09:00:00 Asia/Tokyo
+OnBootSec=2min
+OnUnitInactiveSec=15min
+Persistent=true
+AccuracySec=1s
+Unit=bilberry-daily-report.service
+
+[Install]
+WantedBy=timers.target
